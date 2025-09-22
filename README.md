@@ -20,7 +20,7 @@ High-performance network port scanner with advanced banner grabbing, SSL detecti
 pkg update && pkg upgrade
 pkg install python git
 pip install colorama
-git clone https://github.com/your-repo/fsomap
+git clone https://github.com/fsocietyproject0182/fsomapproject
 cd fsomap
 chmod +x fsomap.py fsomap
 ```
